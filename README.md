@@ -17,7 +17,7 @@ Todos os manifestos de infraestrutura estão alocados de forma declarativa na pa
 ## 🚀 Como instalar e rodar a aplicação (K3D)
 
 **1. Clone o repositório:**
-`git clone https://github.com/lucasmatarelli/guess_game.git`
+`git clone https://github.com/LucasMatarelli/guess-game-k8s.git`
 
 **2. Aplique os manifestos do Kubernetes:**
 Acesse a raiz do projeto e execute:
